@@ -9,6 +9,6 @@ Self-hosted Wazuh SIEM lab tracking sanitized endpoint configurations, custom de
 ## Build Progress
 - [x] Step 1: Initialized Detection-as-Code repo & secret guardrails
 - [x] Step 2: Server tuning, RAM allocation & log retention
-- [ ] Step 3: Centralized Windows & Linux telemetry
+- [x] Step 3: Centralized Windows & Linux telemetry
 - [ ] Step 4: Custom detection rules & validation testing
 - [ ] Step 5: Architecture diagram & portfolio polish
